@@ -1,0 +1,15 @@
+feature,KS,p,shifted
+force_x_rms,0.929,0.0,True
+force_x_std,1.0,0.0,True
+force_x_kurt,0.824,0.0,True
+force_x_p2p,1.0,0.0,True
+force_x_tooth,0.802,0.0,True
+force_y_rms,1.0,0.0,True
+force_y_kurt,0.38,0.0003,True
+force_y_tooth,0.93,0.0,True
+force_z_rms,0.542,0.0,True
+force_z_mean,0.458,0.0,True
+force_z_std,0.943,0.0,True
+force_z_kurt,0.325,0.0031,True
+force_z_p2p,0.841,0.0,True
+force_z_tooth,0.86,0.0,True

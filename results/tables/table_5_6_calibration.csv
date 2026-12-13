@@ -1,0 +1,17 @@
+Task,N,Threshold strategy,F1,Precision,Recall,Threshold,False positives,False negatives,Evaluation passes
+Heavy wear (VB>=80),5,Shared (training 99th percentile),0.6,0.42857142857142855,1.0,-0.2929842381309345,80.0,0.0,140
+Heavy wear (VB>=80),5,Per-tool p99 (warm-up),0.6666666666666666,0.5,1.0,1.6243406106154352,60.0,0.0,140
+Heavy wear (VB>=80),5,Per-tool margin (mu + kappa*sigma),0.5542168674698795,1.0,0.38333333333333336,7.469662490445318,0.0,37.0,140
+Heavy wear (VB>=80),5,Oracle (upper bound; not deployable),0.9836065573765493,,,,,,140
+Heavy wear (VB>=80),10,Shared (training 99th percentile),0.6153846153846154,0.4444444444444444,1.0,-0.2929842381309345,75.0,0.0,135
+Heavy wear (VB>=80),10,Per-tool p99 (warm-up),0.6666666666666666,0.5,1.0,1.620528352496381,60.0,0.0,135
+Heavy wear (VB>=80),10,Per-tool margin (mu + kappa*sigma),0.7096774193548387,1.0,0.55,6.245994975355776,0.0,27.0,135
+Heavy wear (VB>=80),10,Oracle (upper bound; not deployable),0.9836065573765493,,,,,,135
+Wear onset (VB>=30),5,Shared (training 99th percentile),0.9393939393939394,0.8857142857142857,1.0,-0.2929842381309345,16.0,0.0,140
+Wear onset (VB>=30),5,Per-tool p99 (warm-up),0.9754098360655737,0.9916666666666667,0.9596774193548387,1.6243406106154352,1.0,5.0,140
+Wear onset (VB>=30),5,Per-tool margin (mu + kappa*sigma),0.8977777777777778,1.0,0.8145161290322581,2.102384439054144,0.0,23.0,140
+Wear onset (VB>=30),5,Oracle (upper bound; not deployable),0.9799196787143595,,,,,,140
+Wear onset (VB>=30),10,Shared (training 99th percentile),0.9575289575289575,0.9185185185185185,1.0,-0.2929842381309345,11.0,0.0,135
+Wear onset (VB>=30),10,Per-tool p99 (warm-up),0.9754098360655737,0.9916666666666667,0.9596774193548387,1.620528352496381,1.0,5.0,135
+Wear onset (VB>=30),10,Per-tool margin (mu + kappa*sigma),0.9535864978902954,1.0,0.9112903225806451,1.697332288240068,0.0,11.0,135
+Wear onset (VB>=30),10,Oracle (upper bound; not deployable),0.9799196787143595,,,,,,135
