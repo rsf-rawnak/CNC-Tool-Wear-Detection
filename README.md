@@ -65,6 +65,10 @@ https://doi.org/10.1016/j.dib.2023.109574
 
 The raw dataset is not included in this repository. Get it from the original source and follow its terms.
 
+## Research Methodology
+
+![Research Methodology](results/figures/methodology_pipeline.png)
+
 ## Methodology
 
 The pipeline is leakage-free and tool-wise.
@@ -183,6 +187,14 @@ The matching oracle F1-score was 0.9799.
 A short, unlabelled warm-up window is enough to recalibrate the threshold and recover most of the lost performance, with no retraining.
 
 > **Note:** These results come from different evaluation settings and are not interchangeable. The wear-onset calibration results use a different wear definition from the heavy-wear evaluation.
+
+## Feature Distribution Shift
+
+![Feature Distribution Shift](results/figures/feature_distribution_shift.png)
+
+## Calibration Results
+
+![Warm-up Calibration](results/figures/warmup_calibration.png)
 
 ## Main Findings
 

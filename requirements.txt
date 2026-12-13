@@ -1,0 +1,15 @@
+# Core scientific Python stack for the thesis notebook.
+# These are compatibility ranges, not a record of the exact environment used.
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+scikit-learn>=1.2
+matplotlib>=3.6
+seaborn>=0.12
+joblib>=1.2
+jupyter>=1.0
+ipykernel>=6.0
+
+# Before publishing, compare this list with the imports in the final notebook
+# and record the exact tested versions in a separate environment lock file
+# if reproducibility across machines is required.
